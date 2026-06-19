@@ -4,7 +4,7 @@ Turn **anything** in your repo — a skill, a CLI, an MCP server, a pipeline, a 
 
 It ships with a built-in design system (serif headers, monospace labels, warm panel cards, mermaid diagrams, dark/light aware) so the output looks designed instead of generic.
 
-![what it does: input → visualize skill → one self-contained HTML page](#) <!-- optional screenshot -->
+![Example page rendered by the visualize skill](examples/visualize-skill.png)
 
 ## Why
 
